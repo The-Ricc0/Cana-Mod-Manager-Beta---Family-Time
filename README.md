@@ -5,7 +5,7 @@ In-game mod manager for Family Time. Manage your mods directly from the pause me
 
 
  1. \\   Features    \\
--    In-game UI: Access via the new "Mods" button in the pause menu
+-    In-game UI: Access via the new "Mods" button in the pause menu 
 
 -    Validation: Manifests are checked automatically. Broken mods disabled to prevent crashes
 
