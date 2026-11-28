@@ -1,5 +1,5 @@
 
-# \\  Cana Mod Manager    \\  (Beta 1.0.0 Hiiiii papaa!)
+# \\  Cana Mod Manager <3   \\
 In-game mod manager for Family Time. Manage your mods directly from the pause menu, validate manifests automatically, and debug issues with an integrated log viewer
 
 
@@ -19,7 +19,7 @@ In-game mod manager for Family Time. Manage your mods directly from the pause me
 
 -    Debug panel: Built-in log viewer (Game + BepInEx log) with filters to quickly spot errors
 
--    Custom mascot: "Cana" appears in the UI and can be replaced with your own PNG (hey! do you hate Cana so much that you don't want to see me anymo? >.< )
+-    Custom mascot: "Cana" appears in the UI and can be replaced with your own PNG
 
 
 
@@ -66,7 +66,7 @@ id: Required and unique (no special characters)
 
 priority: Higher wins texture conflicts (range: -100 to 100)
 
-dll / textures / data: Set to true to activate specific features (Isn't creating and discovering new things fun? I think soooo!!! you too?? Yes! no? tell me Tell me TELL MEEE!!)
+dll / textures / data: Set to true to activate specific features
  ```
 
 
@@ -130,7 +130,7 @@ Override Numbers:
 [
   {
     "type": "number_override",
-    "target": "GAT.World.gravity",      (Beta feature - not yet properly tested)
+    "target": "GAT.World.gravity",      (Beta feature - not yet properly tested IT'S AN EXAMPLE)
     "value": "-9.81"
   }
 ]
@@ -150,7 +150,6 @@ Override Numbers:
             
                     edit and paste this command: WINEDLLOVERRIDES="winhttp=n,b" /YOUR/PATH/TO/launch.sh %command%
 
-(ma braiin, meeelting...)
  ```
 
 
@@ -172,7 +171,7 @@ Accessible from Mods → Debug. Use the Prev / Next buttons to navigate:
 
 9. \\      Customizing the Mascot      \\
 
--    Cana is embedded in the DLL, but you can replace her (you won't do it, will you papa?):
+Cana is embedded in the DLL, but you can replace her:
 
 -    Create BepInEx/plugins/Mods/ModsMenuArt/Textures/
 
